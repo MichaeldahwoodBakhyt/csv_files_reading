@@ -4,7 +4,7 @@ import 'utils.dart';
 void main() {
   String csv = '''
 name,email,age,city
-Ahmed,ahmed@mail.com,25,Cairo
+michael,michaeldawod@mail.com,23,Tema
 Ali,ali@mail.com,30,Giza
 ''';
 
