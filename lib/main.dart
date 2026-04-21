@@ -1,0 +1,16 @@
+import 'user.dart';
+import 'utils.dart';
+
+void main() {
+  String csv = '''
+name,email,age,city
+Ahmed,ahmed@mail.com,25,Cairo
+Ali,ali@mail.com,30,Giza
+''';
+
+  List<User> users = parseCSV(csv);
+
+  for (var user in users) {
+    print('${user.name} - ${user.age}');
+  }
+}

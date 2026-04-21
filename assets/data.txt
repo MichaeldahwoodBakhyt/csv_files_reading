@@ -1,0 +1,3 @@
+name,email,age,city
+michael,michaeldawod@mail.com,23,Tema
+Ali,ali@mail.com,30,Giza
